@@ -1,17 +1,19 @@
-body{ 
-background-color: rgb(185, 167, 167);
-}
-h1{
- font-size: 60px; 
- color: cyan;
- text-align: center; 
-}
-p{
- font-size: 20px; 
- color: white;
- text-align: center; 
-}
-img{
- width: 50%;
- 
+body { 
+    background-color: rgb(224, 230, 172); 
+} 
+
+h1 { 
+    font-size: 60px; 
+    color: #331818; 
+    text-align: center; 
+} 
+
+p { 
+    font-size: 20px; 
+    color: rgb(255, 255, 255); 
+    text-align: center; 
+} 
+
+img { 
+    width: 50%; 
 }
